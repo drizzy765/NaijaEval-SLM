@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pidgin_support_001",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_002",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_003",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_004",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_005",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_006",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_007",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_008",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_009",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_010",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_011",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_012",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_013",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_014",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_015",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_016",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_017",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_018",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_019",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  },
+  {
+    "id": "pidgin_support_020",
+    "error": "TypeError: Qwen2ForCausalLM.__init__() got an unexpected keyword argument 'load_in_4bit'"
+  }
+]
