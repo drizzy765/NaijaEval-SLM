@@ -119,14 +119,19 @@ def query_judge_local(prompt, model_id="Qwen/Qwen2.5-3B-Instruct", max_new_token
     global _LOCAL_PIPE
     if _LOCAL_PIPE is None:
         import torch  # Only exists on the Colab GPU runtime, not your laptop.
-        from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
+        from transformers import (AutoModelForCausalLM, AutoTokenizer,
+                                    BitsAndBytesConfig, pipeline)
+        # NF4 quantization config: ~3B params fit in a free T4's 16GB.
+        # New transformers takes it as an object; the old load_in_4bit=True
+        # shortcut was removed and throws TypeError (your 20 Colab errors).
+        quant = BitsAndBytesConfig(load_in_4bit=True)
         tok = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True)
         model = AutoModelForCausalLM.from_pretrained(
             model_id,
             trust_remote_code=True,  # Qwen ships custom model code; reviewed upstream.
-            load_in_4bit=True,  # NF4: ~3B params fit in a free T4's 16GB.
+            quantization_config=quant,
             device_map="auto",  # Puts layers on GPU without manual mapping.
-            torch_dtype=torch.bfloat16,  # Colab T4 handles bf16 compute cleanly.
+            dtype=torch.bfloat16,  # Colab T4 handles bf16 compute cleanly.
         )
         _LOCAL_PIPE = pipeline("text-generation", model=model, tokenizer=tok)
     out = _LOCAL_PIPE(prompt, max_new_tokens=max_new_tokens,
