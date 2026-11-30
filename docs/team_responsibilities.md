@@ -20,7 +20,11 @@
 * **vLLM Engine Configuration:** Lead deployment of `src/serving/vllm_engine.py` and PagedAttention settings.
 
 ### Ajiboye Toluwalase Focus Areas
-* **Dataset & Tokenization:** Lead dataset curator for `data/processed/` and token fertility analyzer.
+* **Dataset & Tokenization:** Co-lead dataset curator for `data/processed/` and token fertility analyzer.
+
+### Shared Dataset Policy
+* **Access:** Anyone on the team can get, add, and use datasets in `data/raw/` and `data/processed/` — no single owner gatekeeps data.
+* **Curation:** Both members can add seed examples, reviews, and corrections. Toluwalase keeps final quality check, Oluwatimilehin can still add eval and Pidgin examples freely.
 * **Llama/Phi Training:** Execute QLoRA scripts (`configs/models/llama3.2_3b.yaml`).
 * **Load Testing & Observability:** Lead setup for `benchmarks/locustfile.py` and Prometheus/Grafana dashboard configurations.
 

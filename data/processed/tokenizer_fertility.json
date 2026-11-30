@@ -1,0 +1,34 @@
+{
+  "qwen2.5-3b": {
+    "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+    "pidgin_mean_fertility": 1.177,
+    "english_mean_fertility": 1.262,
+    "pidgin_over_english_ratio": 0.933,
+    "n_pidgin": 500,
+    "n_english": 200
+  },
+  "llama3.2-3b": {
+    "hf_id": "meta-llama/Llama-3.2-3B-Instruct",
+    "pidgin_mean_fertility": 1.174,
+    "english_mean_fertility": 1.23,
+    "pidgin_over_english_ratio": 0.954,
+    "n_pidgin": 500,
+    "n_english": 200
+  },
+  "deepseek-r1-distill-1.5b": {
+    "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "pidgin_mean_fertility": 1.177,
+    "english_mean_fertility": 1.262,
+    "pidgin_over_english_ratio": 0.933,
+    "n_pidgin": 500,
+    "n_english": 200
+  },
+  "phi3.5-mini": {
+    "hf_id": "microsoft/Phi-3.5-mini-instruct",
+    "pidgin_mean_fertility": 1.286,
+    "english_mean_fertility": 1.356,
+    "pidgin_over_english_ratio": 0.949,
+    "n_pidgin": 500,
+    "n_english": 200
+  }
+}

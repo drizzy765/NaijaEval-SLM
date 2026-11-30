@@ -1,0 +1,12 @@
+# Local virtualenvs and secrets: never commit these.
+.venv/
+.env
+# Python bytecode and test caches: regenerable noise.
+__pycache__/
+*.pyc
+.pytest_cache/
+# Upstream NaijaSenti clone (~64MB): regenerable via src/data_pipeline/download_naijasenti.py.
+data/raw/_naijasenti_upstream/
+# Large regenerable downloads: rebuild with the download scripts, keeps clones light.
+data/raw/pidgin_prompts.json
+data/raw/standard_english_prompts.json

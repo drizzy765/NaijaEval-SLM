@@ -1,0 +1,14 @@
+# requirements.txt — NaijaEval-SLM, eval-lab stage.
+# Install with: pip install -r requirements.txt
+# Why each package is here (nothing extra installed):
+# transformers: loads Qwen/Llama/DeepSeek/Phi tokenizers for fertility + judge work.
+# tokenizers: fast backend used by transformers (explicit so Windows gets the wheel).
+# datasets: reliable loader for public sets (multi-domain had a schema bug, kept for future sets).
+# huggingface_hub: login + cached downloads (huggingface-cli login, HF_TOKEN support).
+# pandas + pyarrow: required by `datasets` for table parsing; listed so pip resolves wheels.
+transformers>=4.40
+tokenizers>=0.19
+datasets>=2.18
+huggingface_hub>=0.22
+pandas>=2.0
+pyarrow>=14
