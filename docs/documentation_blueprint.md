@@ -1,8 +1,7 @@
 # NaijaEvalSLM: Project 2 & 3 SLM Evaluation, Fine-Tuning Lab & High-Throughput Serving Engine
 
-**Authors & Lead Machine Learning Engineers:**
-* Agoro Oluwatimilehin (ML Infrastructure & Model Evaluation Lead)
-* Ajiboye Toluwalase (MLOps & Model Fine-Tuning Lead)
+**Author & Lead Machine Learning Engineer:**
+* Agoro Oluwatimilehin (ML Infrastructure, Model Evaluation, Fine-Tuning & Serving — sole owner)
 
 ---
 
@@ -108,16 +107,16 @@ naijaevalslm/
 
 ## 2. Team Workload & Model Assignment Matrix
 
-To prevent code overlap and encourage modular collaboration, work is partitioned by SLM model families and system components:
+Solo project — all areas owned by Agoro Oluwatimilehin:
 
-| Area / Module | **Agoro Oluwatimilehin** | **Ajiboye Toluwalase** |
-| :--- | :--- | :--- |
-| **Assigned Model Families** | **Qwen & DeepSeek Family**<br>• `Qwen/Qwen2.5-3B-Instruct`<br>• `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` | **Llama & Phi Family**<br>• `meta-llama/Llama-3.2-3B-Instruct`<br>• `microsoft/Phi-3.5-mini-instruct` |
-| **Data & Tokenization** | Tokenizer Fertility script & Standard/Nigerian English prompt curation. | Dataset schema validation, Pidgin localization & synthetic augmentation. |
-| **Eval Infrastructure** | LLM-as-a-Judge execution framework & Position/Verbosity bias checks. | Human annotation scoring interface, Cohen's $\kappa$ & Spearman $\rho$ calculators. |
-| **Fine-Tuning Execution** | QLoRA SFT/DPO pipeline implementation for Qwen & DeepSeek models. | QLoRA SFT/DPO pipeline implementation for Llama & Phi models. |
-| **Agent Benchmarking** | Tau-bench style tool evaluation setup (Order & Refund API simulation). | Failure taxonomy parser (wrong tool, invalid args, hallucinated parameters). |
-| **Serving & Infrastructure** | vLLM Engine configuration, PagedAttention setup & Docker build. | Locust load test suite, Prometheus/Grafana metric collectors (TTFT, ITL, KV Cache). |
+| Area / Module | **Agoro Oluwatimilehin (sole owner)** |
+| :--- | :--- |
+| **Assigned Model Families** | **All families**<br>• `Qwen/Qwen2.5-3B-Instruct`<br>• `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B`<br>• `meta-llama/Llama-3.2-3B-Instruct`<br>• `microsoft/Phi-3.5-mini-instruct` |
+| **Data & Tokenization** | Tokenizer Fertility script, Standard/Nigerian English curation, Pidgin localization & synthetic augmentation. |
+| **Eval Infrastructure** | LLM-as-a-Judge framework, Position/Verbosity bias checks, human annotation interface, Cohen's $\kappa$ & Spearman $\rho$. |
+| **Fine-Tuning Execution** | QLoRA SFT/DPO pipelines for all four models. |
+| **Agent Benchmarking** | Tau-bench tool eval setup + failure taxonomy parser. |
+| **Serving & Infrastructure** | vLLM Engine + PagedAttention + Docker, Locust suite, Prometheus/Grafana collectors (TTFT, ITL, KV Cache). |
 
 ---
 
@@ -125,9 +124,9 @@ To prevent code overlap and encourage modular collaboration, work is partitioned
 
 ### Target SLMs
 1. **`Qwen/Qwen2.5-3B-Instruct`** (Primary - Oluwatimilehin)
-2. **`meta-llama/Llama-3.2-3B-Instruct`** (Primary - Toluwalase)
+2. **`meta-llama/Llama-3.2-3B-Instruct`** (Primary - Oluwatimilehin)
 3. **`deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B`** (Reasoning Baseline - Oluwatimilehin)
-4. **`microsoft/Phi-3.5-mini-instruct`** (Efficiency Baseline - Toluwalase)
+4. **`microsoft/Phi-3.5-mini-instruct`** (Efficiency Baseline - Oluwatimilehin)
 
 ### Cloud Compute & Free Tier GPU Strategy
 * **Google Colab (Free Tier):** T4 GPU (16GB VRAM) — Ideal for Tokenizer profiling, EDA, small LLM-as-a-judge batches, and basic testing.
@@ -170,9 +169,8 @@ To prevent code overlap and encourage modular collaboration, work is partitioned
 
 Welcome to the central documentation hub for **NaijaEvalSLM** — a multilingual SLM evaluation, fine-tuning, and high-throughput serving project for Nigerian English and Pidgin customer support scenarios.
 
-## Project Directors
-* **Agoro Oluwatimilehin** (Model Evaluation & Qwen/DeepSeek Pipelines)
-* **Ajiboye Toluwalase** (Fine-Tuning Pipelines & Llama/Phi Infrastructure)
+## Project Lead
+* **Agoro Oluwatimilehin** (Model Evaluation, Fine-Tuning, and Serving — all pipelines)
 
 ## Documentation Structure
 1. [`TEAM_RESPONSIBILITIES.md`](./TEAM_RESPONSIBILITIES.md): Ownership breakdown, workflow policies, and git branch strategy.

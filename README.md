@@ -10,9 +10,8 @@ NaijaEvalSLM covers two main milestones:
 
 The project evaluates 3B-class open-weight models, measures multilingual quality and safety, and packages the best-performing model into a production-style serving stack.
 
-## Project Directors
-* **Agoro Oluwatimilehin** (Model Evaluation & Qwen/DeepSeek Pipelines)
-* **Ajiboye Toluwalase** (Fine-Tuning Pipelines & Llama/Phi Infrastructure)
+## Project Lead
+* **Agoro Oluwatimilehin** (Model Evaluation, Fine-Tuning, and Serving — all pipelines)
 
 ## Documentation Structure
 1. [`TEAM_RESPONSIBILITIES.md`](./TEAM_RESPONSIBILITIES.md): Ownership breakdown, workflow policies, and git branch strategy.

@@ -35,6 +35,6 @@ Higher fertility rates indicate that the model breaks text into smaller sub-word
 
 | Stage | Platform | GPU Specs | Cost | Responsible |
 | :--- | :--- | :--- | :--- | :--- |
-| EDA & Tokenizer Profiling | Google Colab | 1x Tesla T4 (16GB) | Free | Both |
-| SFT / QLoRA Training | Kaggle / RunPod | 2x T4 or 1x RTX 4090 | Free / < $5 total | Oluwatimilehin / Toluwalase |
-| vLLM Serving & Load Test | Modal / RunPod | 1x NVIDIA A10G (24GB) | ~$0.40/hr | Both |
+| EDA & Tokenizer Profiling | Google Colab | 1x Tesla T4 (16GB) | Free | Oluwatimilehin |
+| SFT / QLoRA Training | Kaggle / RunPod | 2x T4 or 1x RTX 4090 | Free / < $5 total | Oluwatimilehin |
+| vLLM Serving & Load Test | Modal / RunPod | 1x NVIDIA A10G (24GB) | ~$0.40/hr | Oluwatimilehin |
