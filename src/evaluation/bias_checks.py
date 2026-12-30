@@ -72,8 +72,8 @@ def analyze_position_swap(scores_ab, scores_ba):
         a_ba = scores_ba["A"][dimension]
         b_ba = scores_ba["B"][dimension]
         shifts[dimension] = {
-            "candidate_a": a_ba - a_ab,
-            "candidate_b": b_ba - b_ab,
+            "candidate_a_second_minus_first": a_ba - a_ab,
+            "candidate_b_second_minus_first": b_ab - b_ba,
         }
         rank_flips[dimension] = (a_ab > b_ab) != (a_ba > b_ba)
     return {
